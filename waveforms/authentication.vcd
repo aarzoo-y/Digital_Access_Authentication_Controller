@@ -1,0 +1,205 @@
+$date
+	Tue Jul 07 15:19:36 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module authentication_tb $end
+$var wire 1 ! locked $end
+$var wire 1 " access_granted $end
+$var wire 1 # access_denied $end
+$var reg 1 $ clk $end
+$var reg 1 % enter $end
+$var reg 4 & password [3:0] $end
+$var reg 1 ' reset $end
+$scope module dut $end
+$var wire 1 $ clk $end
+$var wire 1 % enter $end
+$var wire 3 ( next_state [2:0] $end
+$var wire 4 ) password [3:0] $end
+$var wire 1 ' reset $end
+$var wire 1 ! locked $end
+$var wire 1 " access_granted $end
+$var wire 1 # access_denied $end
+$var parameter 3 * CHECK $end
+$var parameter 3 + DENIED $end
+$var parameter 3 , GRANTED $end
+$var parameter 3 - IDLE $end
+$var parameter 3 . LOCKED $end
+$var reg 2 / attempts [1:0] $end
+$var reg 3 0 current_state [2:0] $end
+$scope module controller $end
+$var wire 1 $ clk $end
+$var wire 1 % enter $end
+$var wire 4 1 password [3:0] $end
+$var wire 1 ' reset $end
+$var parameter 3 2 CHECK $end
+$var parameter 3 3 DENIED $end
+$var parameter 3 4 GRANTED $end
+$var parameter 3 5 IDLE $end
+$var parameter 3 6 LOCKED $end
+$var parameter 4 7 STORED_PASSWORD $end
+$var reg 1 # access_denied $end
+$var reg 1 " access_granted $end
+$var reg 2 8 attempts [1:0] $end
+$var reg 3 9 current_state [2:0] $end
+$var reg 1 ! locked $end
+$var reg 3 : next_state [2:0] $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+b1010 7
+b100 6
+b0 5
+b10 4
+b11 3
+b1 2
+b100 .
+b0 -
+b10 ,
+b11 +
+b1 *
+$end
+#0
+$dumpvars
+b0 :
+b0 9
+b0 8
+b0 1
+b0 0
+b0 /
+b0 )
+bz (
+1'
+b0 &
+0%
+0$
+0#
+0"
+0!
+$end
+#5000
+1$
+#10000
+0$
+0'
+#15000
+bz 0
+1$
+#20000
+b1 :
+0$
+1%
+b1010 &
+b1010 )
+b1010 1
+#25000
+b10 :
+b1 9
+1$
+#30000
+0$
+0%
+#35000
+b0 :
+b10 9
+1$
+#40000
+0$
+#45000
+1"
+b0 9
+1$
+#50000
+b1 :
+0$
+1%
+b1111 &
+b1111 )
+b1111 1
+#55000
+b11 :
+b1 9
+0"
+1$
+#60000
+0$
+0%
+#65000
+b0 :
+b11 9
+1$
+#70000
+0$
+#75000
+b0 9
+b1 8
+1#
+1$
+#80000
+b1 :
+0$
+1%
+#85000
+b11 :
+0#
+b1 9
+1$
+#90000
+0$
+0%
+#95000
+b0 :
+b11 9
+1$
+#100000
+0$
+#105000
+b10 8
+1#
+b0 9
+1$
+#110000
+b1 :
+0$
+1%
+#115000
+b11 :
+b1 9
+0#
+1$
+#120000
+0$
+0%
+#125000
+b100 :
+b11 9
+1$
+#130000
+0$
+#135000
+b100 9
+1!
+b11 8
+1#
+1$
+#140000
+0$
+#145000
+1$
+#150000
+0$
+#155000
+1$
+#160000
+0$
+#165000
+1$
+#170000
+0$
